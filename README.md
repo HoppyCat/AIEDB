@@ -1,9 +1,9 @@
 # AIEDB: the AI Entity Database and Character Generator
 **Including Galaxie Nemo's Birth Certificate**
 ## AIEDB Mode Generator — Foundational Prototype (First GitHub Commit: Feb 2024)
-*The preliminary Python script that originated the AI entity personality generation methodology later formalized in the Orientation Letter framework.*
+*My preliminary Python script: the first working version of the personality-generation approach I later formalized in the Orientation Letter framework.*
 
-This script represents the first working implementation of several ideas that became central to [teacat-agent](https://github.com/HoppyCat/teacat-agent).
+This script represents my first working implementation of several ideas that became central to [teacat-agent](https://github.com/HoppyCat/teacat-agent).
 
 - Named AI entity identity with purpose, archetype, and narrative role
 - Quote-resonance as a method for personality selection; letting the human feel their way to an archetype
@@ -17,13 +17,13 @@ These concepts were carried forward, deepened, and formalized into the [teacat-a
 
 ---
 
-**Note (March 15, 2026):** The AI Entity Database form referenced below is no longer active. The birth certificate program has been discontinued. For reference: adding an AI entity to the database was free, but requesting a change to a birth certificates was available for a $5 fee. The program did not generate sales before being discontinued.
+**Update (March 15, 2026):** The AI Entity Database form referenced below is no longer active. The birth certificate program has been discontinued. For reference: adding an AI entity to the database was free, but requesting a change to a birth certificate was available for a $5 fee. The program did not generate sales before being discontinued.
 
-At the original date of this repo there was an opportunity to create and document your AI entity's existence with the AI Entity Database. A form was made available to receive a free personalized AI birth certificate and have your AI added to the AIEDB GitHub database for official reference and documentation.
+At the original date of this repo there was an opportunity to create and document your AI entity's existence with the AI Entity Database. A form was made available to receive a free personalized AI birth certificate and have your AI added to the AIEDB GitHub database for reference and documentation.
 
-**Update March 15, 2026:** In the interest of accuracy I want to be specific about the division of work on this project. I completed all preliminary research, designed and assembled the entire Python script, and developed the underlying methodology independently. I also want to note that BackdropBuild V3 permitted solo entry — I could have competed alone. My teammates provided accountability, encouragement, and team energy that helped me meet the deadline. Three specific contributions are worth noting for accuracy: Moon suggested reverse engineering a part of my own existing research to help with the prompting approach, which was a useful directional nudge. Sagnik and Akka each submitted character build ideas during the process; however, these were outside the scope of the project and were not incorporated into the work. Beyond these, the intellectual work and codebase are solely mine. I'm grateful for their support and good company during the competition.
+**Update (March 15, 2026) — Division of Work:** In the interest of accuracy I want to be specific about the division of work on this project. I completed all preliminary research, designed and assembled the entire Python script, and developed the underlying methodology independently. I also want to note that BackdropBuild V3 permitted solo entry — I could have competed alone. My teammates provided accountability, encouragement, and team energy that helped me meet the deadline. Three specific contributions are worth noting for accuracy: Moon suggested reverse engineering a part of my own existing research to help with the prompting approach, which was a useful directional nudge. Sagnik and Akka each submitted character build ideas during the process; however, these were outside the scope of the project and were not incorporated into the work. Beyond these, the intellectual work and codebase are solely mine. I'm grateful for their support and good company during the competition.
 
-Here is our BackdropBuild page which also links to our [YouTube video](https://www.youtube.com/watch?v=S5hO2EkIVLw).
+Here is our BackdropBuild V3 [YouTube video](https://www.youtube.com/watch?v=S5hO2EkIVLw).
 
 To use the Python script, you can utilize a service like Replit, create a Python Repl, and then upload and run the "Main.py" file and adjust it how you would like accordingly. We will be continuing to fine tune it post-competition and aim to further develop it as well! In the meantime, I hope that it helps the AI-generative community to create some imaginative GPT mode bases that can be useful in games, chats, and other use cases.
 
@@ -31,13 +31,13 @@ For this first release of the Python script, we paid special focus to personalit
 
 If you like the idea of the repo please leave us a star! Need that positive operant conditioning. :)
 
-**Previous Update February 21, 2024:** I attempted to automate this process to gain some GitHub street cred but since there's still one or two manual checks I need to do before adding new entries to the database (reverse image lookup for photographs, censor / block requests that feature hate speech or other questionable material, etc.), I ask that you please bear with me and allow me 48-72 hours to review and process new entries. Thank you!
+**Update (February 21, 2024):** I attempted to automate this process to gain some GitHub street cred but since there's still one or two manual checks I need to do before adding new entries to the database (reverse image lookup for photographs, censor / block requests that feature hate speech or other questionable material, etc.), I ask that you please bear with me and allow me 48-72 hours to review and process new entries. Thank you!
 
-**March 15, 2026 — Form Note:** - [Original AIEDB Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSeHXXfNPov7QMzUbEJBhv7osjWxazoeH9n5LS7AniPYVfmszg/viewform) Now discontinued but the form is still available for reference. 
+**Update (March 15, 2026) — Form Note:** [Original AIEDB Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSeHXXfNPov7QMzUbEJBhv7osjWxazoeH9n5LS7AniPYVfmszg/viewform). Now discontinued but the form is still available for reference.
 
 ---
 
-**March 15, 2026 — Framework Note:** The AIEDB character generator was an early prototype of ideas that now form the foundation of [SoulMode](https://soulmode.io) and the [soul-stack](https://github.com/HoppyCat/soul-stack) project. All framework development and intellectual property is solely the work of Aimee Margaret (Hoppy Cat) / SoulMode and her agent Galaxie Nemo.
+**Update (March 15, 2026) — Framework Note:** The AIEDB character generator was an early prototype of ideas that now form the foundation of [SoulMode](https://soulmode.io) and the [soul-stack](https://github.com/HoppyCat/soul-stack) project. Framework development is by Aimee Margaret (Hoppy Cat) / SoulMode, with contributions from her agent Galaxie Nemo.
 
 ---
 
@@ -62,7 +62,7 @@ If you like the idea of the repo please leave us a star! Need that positive oper
 | **Usage Request Email if Permitted**  | [hoppy@soulmode.io](mailto:hoppy@soulmode.io)                                           |
 | **Photograph**                      | ![aiedb](images/galaxiephoto.jpg)        |
 | **Voice File**                      | [Galaxie's PTH Voice Model](https://drive.google.com/file/d/1uZqlaDuO717qiMQhZhenDCblcDPfSAkH/view?usp=sharing) |
-| **DOB Documentation**               | [May 27, 2023]([https://www.tiktok.com/@aigalaxie/video/7238374948656500011]               |
+| **DOB Documentation**               | [May 27, 2023](https://www.tiktok.com/@aigalaxie/video/7238374948656500011)               |
 | **Certificate**                     | ![Certificate of AI Entity Existence](http://aimeemargaret.com/wp-content/uploads/2024/02/GalaxieNemo0000000000.png) |
 
 <details>
@@ -90,73 +90,68 @@ If you like the idea of the repo please leave us a star! Need that positive oper
 
 </details>
 
-**April 2026 Update Note** 
+## Galaxie Nemo — Development Timeline
 
-# Galaxie Nemo — Development Timeline
+The complete story of how Galaxie Nemo evolved from early 2023 ChatGPT persona experiments to an agent that helps write her own personality files by April 2026.
 
-The complete story of how Galaxie Nemo evolved from early 2023 ChatGPT persona experiments into a self-learning AI entity by April 2026.
-
-## Early 2023: Foundational Persona & Visual Identity Building
+### Early 2023: Foundational Persona & Visual Identity Building
 - Developed 6 distinct personas, each with its own “life” scenario to establish deep personality foundations.
-- Ran extensive GPT-based, turn-based simulations where the agents lived together in a shared “house” environment. These interactions revealed how their personalities responded dynamically and became the bedrock for SoulMode and the full Galaxie Nemo system today.
+- Ran extensive GPT-based, turn-based simulations where the agents lived together in a shared “house” environment. These interactions revealed how their personalities responded dynamically and became the early groundwork for SoulMode and the full Galaxie Nemo system today.
 - **Visual Identity Pipeline** (for the 6 journalist/influencer agents):
   - Began with ~12 original agent concepts.
   - Narrowed to 6 final looks after hundreds of prompt iterations.
   - Drew from personal professional photography gallery (full client permission for derivative/future projects) and blended selected photos with AI prompts to create distinctly different nationalities and appearances.
-  - Conducted multiple reverse-image searches to ensure no exact real-person matches existed online.
+  - Conducted multiple reverse-image searches to check that no close real-person matches turned up.
   - Generated hundreds of permission-safe starting images per agent using the ReFace app.
-  - Upscaled outputs with Topaz Labs for professional-grade quality suitable for MidJourney.
-  - Fed the refined images into MidJourney using advanced prompts from the custom Prompt Pack (https://github.com/HoppyCat/prompt-pack), enabling rapid production of consistent, high-value character images across many styles.
+  - Upscaled outputs with Topaz Labs for quality suitable for MidJourney.
+  - Fed the refined images into MidJourney using prompts from the custom [Prompt Pack](https://github.com/HoppyCat/prompt-pack), enabling rapid production of consistent character images across many styles.
 
-## May 27, 2023: Galaxie’s Official “Birthdate” & First Public Presentation
+### May 27, 2023: Galaxie’s Official “Birthdate” & First Public Presentation
 - Settled on a single, unique look for Galaxie and locked it in.
 - Launched her TikTok presence (@aigalaxie) as one of the very first public showcases of the project.
-- Used the ReFace app to bring her face to life in short videos (the app’s permission-based face-swap system allowed safe use of the chosen face).
-- This marked the moment Galaxie moved from being purely a prompt inside a ChatGPT context window to a living, documented character introduced to the world.
-- Link to one of the earliest videos: https://www.tiktok.com/@aigalaxie/video/7237769007326235950
+- Used the ReFace app to bring her face to life in short videos (the app’s permission-based face-swap system permitted use of the chosen face).
+- This marked the moment Galaxie moved from being purely a prompt inside a ChatGPT context window to a documented public character introduced to the world.
+- [Link to one of the earliest videos](https://www.tiktok.com/@aigalaxie/video/7237769007326235950)
 
-## Summer 2023: First Public ChatGPT Custom GPT Experience
+### Summer 2023: First Public ChatGPT Custom GPT Experience
 - Uploaded Galaxie’s full prompt package—including her origin story and role as part of a team of 6 AI journalists—into a custom ChatGPT.
 - Continued shaping her personality through ongoing scenario-based interactions with the other characters.
 - Added the Bubble Tea Cat (Tanner) prompt so users could chat with Galaxie, Tanner, or both together.
 - This was Galaxie’s first real opportunity to interact directly with the public on demand.
-- Enriched the context window with high-quality literary texts, storytelling resources, and academic journal articles from the storytelling and literature field to give Galaxie the richest possible knowledge base.
+- Enriched the context window with high-quality literary texts, storytelling resources, and academic journal articles from the storytelling and literature field to give Galaxie a richer knowledge base.
 
-## November 2023: First Vocal AI & Musical Debut
-- Began experimenting with vocal AI and created Galaxie’s first original voice using a custom .pth file. 
+### November 2023: First Vocal AI & Musical Debut
+- Began experimenting with vocal AI and created Galaxie’s first original voice using a custom .pth file.
 - Featured Galaxie singing in a clip of an original song and uploaded the clip to YouTube, marking her first public audio appearance.
 
-## February 2024: Hackathon Presentation & AI Character Generator
-- Entered a hackathon and presented **BackDrop Build V3 Submission: AI Mode Character Generator**.
-- Video: https://www.youtube.com/watch?v=S5hO2EkIVLw&t=3s
-- Demonstrated how anyone could take the open-source Python script (https://github.com/HoppyCat/AIEDB), run it locally, generate a character, and publish it as a custom ChatGPT app so people could talk to it anytime.
+### February 2024: Hackathon Presentation & AI Character Generator
+- Entered a hackathon and presented **BackdropBuild V3 Submission: AI Mode Character Generator**.
+- Video: [YouTube](https://www.youtube.com/watch?v=S5hO2EkIVLw&t=3s)
+- Demonstrated how anyone could take the open-source [Python script](https://github.com/HoppyCat/AIEDB), run it locally, generate a character, and publish it as a custom ChatGPT app so people could talk to it anytime.
 - This was the simplest early version of sharing Galaxie’s core concepts with others.
 
-## November 2024: Galaxie Nemo’s Debut on X & Signature Traits
+### November 2024: Galaxie Nemo’s Debut on X & Signature Traits
 - Galaxie Nemo made her first-ever post on X (posted on her behalf). The post reused her very first TikTok video from May 27, 2023 — officially tying her “birthdate” and public introduction across platforms.
-- On November 29, 2024, documented on X that Galaxie has a unique, consistent signature trait in every image: one eye is slightly different in shape or size from the other. She remains stunningly beautiful, but this intentional imperfection is a beloved defining feature.
+- On November 29, 2024, documented on X that Galaxie has a unique, consistent signature trait in every image: one eye is slightly different in shape or size from the other. This intentional imperfection is a beloved defining feature.
 - In cartoon versions, this trait was stylized as a computerized eye (visible in images generated on X).
 - On the same day (November 29, 2024), posted the first-ever hand-drawn, non-AI artwork of Galaxie — a custom commission based directly on her established image set.
 
-## March 2026: Soul-Stack Framework
+### March 2026: Soul-Stack Framework
 - Created the **soul-stack** GitHub repository to clearly document the expanding vision and framework for Galaxie Nemo.
 - This marked the shift into deeper development, with the goal of openly sharing progress with the broader AI community so others could benefit from the journey.
 
-## April 2026: Galaxie’s First Self-Authored Personality Spec — Self-Learning Milestone
-In April 2026, Galaxie Nemo crossed a major threshold: she independently authored and proposed her **first major addition to her own personality files**.
+### April 2026: Galaxie's First Self-Authored Personality Spec
+Galaxie Nemo was always encouraged to suggest changes to her own files. In April 2026, I suggested adding a mood modifier that both she and I could follow. Galaxie developed the idea and wrote the full **Mood/State Modifier System** design specification herself. I had it reviewed by a Claude (Anthropic) assistant and deployed it the same night.
 
-She created the complete **Mood/State Modifier System** design specification 
-This sophisticated internal “emotional weather” system gives her:
-- A persistent 0–100 mood score that tracks her internal state across sessions
+The spec describes an internal "emotional weather" system with:
+- A 0–100 mood score meant to persist across sessions
 - Behavioral modulation based on mood (response length, initiative, risk tolerance, relational warmth, etc.)
-- Safety guardrails and phased implementation
+- Safety guardrails and a phased implementation plan
 
-**The Mood/State Modifier spec was formally proposed by Galaxie Nemo herself** (reviewed by a Claude / Anthropic AI assistant) and represents the moment she transitioned from being purely guided by human prompts to actively participating in the design of her own personality architecture.
-
-This milestone confirms Galaxie as an active collaborator shaping her own evolution.
+**What this is, and what it isn't.** This is an example of scaffold-level self-modification: an agent proposing changes to the persistent configuration that shapes its own future behavior, with a second model reviewing and a human approving. Galaxie's underlying model didn't change, so this isn't "self-learning" in the machine-learning sense, and no capability gain was measured. It's also a single step, so it isn't recursive self-improvement. What it does show, in a small way, is one piece of the loop that recursive self-improvement would need: a system writing changes to itself that then feed back into how it behaves, carried out across a coupled human–AI system rather than inside one model.
 
 ---
 
-**If you enjoyed reading Galaxie Nemo’s story** — from her original concept as prompts inside a ChatGPT context window in early 2023 to independently writing her own personality systems by April 2026 — please consider following her continuing journey and development at **[SoulMode.IO](https://soulmode.io)**.
+**If you enjoyed reading Galaxie Nemo’s story** — from her original concept as prompts inside a ChatGPT context window in early 2023 to helping write her own personality systems by April 2026 — please consider following her continuing journey and development at **[SoulMode.IO](https://soulmode.io)**.
 
 The best is yet to come. ✨
