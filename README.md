@@ -122,7 +122,7 @@ The complete story of how Galaxie Nemo evolved from early 2023 ChatGPT persona e
 
 ### November 2023: First Vocal AI & Musical Debut
 - Began experimenting with vocal AI and created Galaxie’s first original voice using a custom .pth file.
-- Featured Galaxie singing in a clip of an original song and [uploaded the clip to YouTube](https://www.youtube.com/shorts/lSKaupYpmk8), marking her first public audio appearance.
+- Featured Galaxie singing in a clip of an original song and [uploaded the clip to YouTube](https://www.youtube.com/watch?v=lSKaupYpmk8), marking her first public audio appearance.
 
 ### February 2024: Hackathon Presentation & AI Character Generator
 - Entered a hackathon and presented **BackdropBuild V3 Submission: AI Mode Character Generator**.
