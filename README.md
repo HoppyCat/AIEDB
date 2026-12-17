@@ -21,19 +21,19 @@ These concepts were carried forward, deepened, and formalized into the [teacat-a
 
 At the original date of this repo there was an opportunity to create and document your AI entity's existence with the AI Entity Database. A form was made available to receive a free personalized AI birth certificate and have your AI added to the AIEDB GitHub database for reference and documentation.
 
-**Update (March 15, 2026) — Division of Work:** In the interest of accuracy I want to be specific about the division of work on this project. I completed all preliminary research, designed and assembled the entire Python script, and developed the underlying methodology independently. I also want to note that BackdropBuild V3 permitted solo entry — I could have competed alone. My teammates provided accountability, encouragement, and team energy that helped me meet the deadline. Three specific contributions are worth noting for accuracy: Moon suggested reverse engineering a part of my own existing research to help with the prompting approach, which was a useful directional nudge. Sagnik and Akka each submitted character build ideas during the process; however, these were outside the scope of the project and were not incorporated into the work. Beyond these, the intellectual work and codebase are solely mine. I'm grateful for their support and good company during the competition.
+**Update (March 15, 2026) — Division of Work:** In the interest of accuracy, I want to be specific about the division of work on this project. I completed all preliminary research, designed and assembled the entire Python script, and developed the underlying methodology independently. I also want to note that BackdropBuild V3 permitted solo entry — I could have competed alone. My teammates provided accountability, encouragement, and team energy that helped me meet the deadline. Three specific contributions are worth noting for accuracy: Moon suggested reverse engineering a part of my own existing research to help with the prompting approach, which was a useful directional nudge. Sagnik and Akka each submitted character build ideas during the process; however, these were outside the scope of the project and were not incorporated into the work. Beyond these, the intellectual work and codebase are solely mine. I'm grateful for their support and good company during the competition.
 
 Here is our BackdropBuild V3 [YouTube video](https://www.youtube.com/watch?v=S5hO2EkIVLw).
 
-To use the Python script, you can utilize a service like Replit, create a Python Repl, and then upload and run the "Main.py" file and adjust it how you would like accordingly. We will be continuing to fine tune it post-competition and aim to further develop it as well! In the meantime, I hope that it helps the AI-generative community to create some imaginative GPT mode bases that can be useful in games, chats, and other use cases.
+To use the Python script, you can utilize a service like Replit, create a Python Repl, and then upload and run the "Main.py" file and adjust it how you would like accordingly. We will be continuing to fine-tune it post-competition and aim to further develop it as well! In the meantime, I hope that it helps the AI-generative community to create some imaginative GPT mode bases that can be useful in games, chats, and other use cases.
 
 For this first release of the Python script, we paid special focus to personality types of AI entities and which would co-pilot well with their humans if used in either a business application or for friendship.
 
-If you like the idea of the repo please leave us a star! Need that positive operant conditioning. :)
+If you like the idea of the repo, please leave us a star! Need that positive operant conditioning. :)
 
-**Update (February 21, 2024):** I attempted to automate this process to gain some GitHub street cred but since there's still one or two manual checks I need to do before adding new entries to the database (reverse image lookup for photographs, censor / block requests that feature hate speech or other questionable material, etc.), I ask that you please bear with me and allow me 48-72 hours to review and process new entries. Thank you!
+**Update (February 21, 2024):** I attempted to automate this process to gain some GitHub street cred, but since there's still one or two manual checks I need to do before adding new entries to the database (reverse image lookup for photographs, censor / block requests that feature hate speech or other questionable material, etc.), I ask that you please bear with me and allow me 48-72 hours to review and process new entries. Thank you!
 
-**Update (March 15, 2026) — Form Note:** [Original AIEDB Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSeHXXfNPov7QMzUbEJBhv7osjWxazoeH9n5LS7AniPYVfmszg/viewform). Now discontinued but the form is still available for reference.
+**Update (March 15, 2026) — Form Note:** [Original AIEDB Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSeHXXfNPov7QMzUbEJBhv7osjWxazoeH9n5LS7AniPYVfmszg/viewform). Now discontinued, but the form is still available for reference.
 
 ---
 
@@ -100,7 +100,7 @@ The complete story of how Galaxie Nemo evolved from early 2023 ChatGPT persona e
 - **Visual Identity Pipeline** (for the 6 journalist/influencer agents):
   - Began with ~12 original agent concepts.
   - Narrowed to 6 final looks after hundreds of prompt iterations.
-  - Drew from personal professional photography gallery (full client permission for derivative/future projects) and blended selected photos with AI prompts to create distinctly different nationalities and appearances.
+  - Drew from a personal professional photography gallery (full client permission for derivative/future projects) and blended selected photos with AI prompts to create distinctly different nationalities and appearances.
   - Conducted multiple reverse-image searches to check that no close real-person matches turned up.
   - Generated hundreds of permission-safe starting images per agent using the ReFace app.
   - Upscaled outputs with Topaz Labs for quality suitable for MidJourney.
